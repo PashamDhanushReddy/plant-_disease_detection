@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #0f2027;
+}
+
+/* Dropzone overrides for dark theme */
+.MuiDropzoneArea-root {
+  background: rgba(255,255,255,0.05) !important;
+  border: 2px dashed rgba(86,204,242,0.4) !important;
+  border-radius: 16px !important;
+  min-height: 160px !important;
+  transition: border-color 0.2s !important;
+}
+.MuiDropzoneArea-root:hover {
+  border-color: rgba(86,204,242,0.9) !important;
+}
+.MuiDropzoneArea-text {
+  color: rgba(255,255,255,0.7) !important;
+  font-size: 15px !important;
+  font-family: 'Inter', sans-serif !important;
+}
+.MuiDropzoneArea-icon {
+  color: rgba(86,204,242,0.6) !important;
+  width: 40px !important;
+  height: 40px !important;
+}
