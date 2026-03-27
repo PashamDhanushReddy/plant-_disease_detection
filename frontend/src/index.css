@@ -10,7 +10,6 @@ body {
   background: #0f2027;
 }
 
-/* Dropzone overrides for dark theme */
 .MuiDropzoneArea-root {
   background: rgba(255,255,255,0.05) !important;
   border: 2px dashed rgba(86,204,242,0.4) !important;

@@ -3,7 +3,6 @@ import React from "react";
 import CircularProgress from "@material-ui/core/CircularProgress";
 const axios = require("axios").default;
 
-// --- Inline CSS styles for a premium dark design ---
 const styles = {
   root: {
     minHeight: "100vh",
@@ -116,8 +115,8 @@ const styles = {
     height: "100%",
     width: `${pct}%`,
     background: pct > 70 ? "linear-gradient(90deg,#43e97b,#38f9d7)" :
-                pct > 40 ? "linear-gradient(90deg,#f7971e,#ffd200)" :
-                           "linear-gradient(90deg,#f953c6,#b91d73)",
+      pct > 40 ? "linear-gradient(90deg,#f7971e,#ffd200)" :
+        "linear-gradient(90deg,#f953c6,#b91d73)",
     borderRadius: "3px",
     transition: "width 0.6s ease",
   }),
@@ -167,7 +166,6 @@ const styles = {
   },
 };
 
-// Native drag-and-drop upload zone - no library restrictions
 const NativeUploadZone = ({ onSelectFile }) => {
   const inputRef = useRef();
   const [dragging, setDragging] = React.useState(false);
@@ -264,7 +262,7 @@ export const ImageUpload = () => {
     <div style={styles.root}>
       {/* Header */}
       <header style={styles.header}>
-        <span style={styles.headerTitle}>🌿 PlantGuard AI</span>
+        <span style={styles.headerTitle}>🌿 Plant Disease Detector</span>
         <span style={styles.headerBadge}>38 CLASSES</span>
       </header>
 
@@ -274,9 +272,9 @@ export const ImageUpload = () => {
           {/* Card Header (shown when no image) */}
           {!image && (
             <div style={styles.cardHeader}>
-              <div style={styles.cardIcon}>🔬</div>
+              <div style={styles.cardIcon}>🌿</div>
               <h2 style={styles.cardTitle}>Plant Disease Detector</h2>
-              <p style={styles.cardSubtitle}>Upload a leaf image to detect diseases instantly using AI</p>
+              <p style={styles.cardSubtitle}>Upload a leaf image to detect diseases instantly!</p>
             </div>
           )}
 
